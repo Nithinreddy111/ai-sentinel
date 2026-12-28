@@ -1,2 +1,122 @@
 # ai-sentinel
-AI-powered LLM failure investigation, automated response evaluation, error classification, self-correction and model reliability benchmarking.
+# AI Sentinel
+
+### Automated LLM Failure Investigation and Correction System
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+
+## Overview
+
+AI Sentinel is an AI engineering project focused on
+investigating, evaluating and correcting failures in
+large language model responses.
+
+The project aims to improve AI reliability through
+automated failure detection, evidence-based correction
+and systematic performance evaluation.
+
+## Problem Statement
+
+Large language models can produce incorrect, incomplete,
+irrelevant or unsupported responses.
+
+Manually identifying and investigating these failures
+at scale is time-consuming.
+
+AI Sentinel aims to provide an automated framework
+for identifying, classifying and correcting AI failures.
+
+## Planned Features
+
+- Automated LLM response evaluation
+- Factual error detection
+- Hallucination detection
+- Failure classification
+- Evidence-based response correction
+- Automated correction verification
+- Model performance benchmarking
+- Interactive evaluation dashboard
+
+## Planned System Architecture
+
+Question and Reference Evidence
+        |
+        v
+AI Response Generation
+        |
+        v
+Failure Detection
+        |
+        v
+Failure Classification
+        |
+        v
+Correction Engine
+        |
+        v
+Verification Engine
+        |
+        v
+Evaluation Report
+
+## Planned Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Programming | Python |
+| Deep Learning | PyTorch |
+| Language Models | Hugging Face Transformers |
+| NLP | Sentence Transformers |
+| Machine Learning | Scikit-learn |
+| Data Processing | Pandas, NumPy |
+| Visualization | Matplotlib, Plotly |
+| Dashboard | Streamlit |
+| Testing | Pytest |
+| Version Control | Git, GitHub |
+
+## Repository Structure
+
+- data/ - Evaluation datasets
+- src/ - Core AI modules
+- tests/ - Automated tests
+- notebooks/ - Model experiments
+- results/ - Evaluation outputs
+- docs/ - Technical documentation
+- main.py - Project entry point
+- requirements.txt - Planned dependencies
+
+## Getting Started
+
+Run the project initialization script:
+
+```bash
+python main.py
+```
+
+## Development Roadmap
+
+- [x] Phase 1: Project initialization
+- [ ] Phase 2: Evaluation dataset preparation
+- [ ] Phase 3: AI model integration
+- [ ] Phase 4: Failure detection
+- [ ] Phase 5: Failure classification
+- [ ] Phase 6: Correction engine
+- [ ] Phase 7: Verification engine
+- [ ] Phase 8: Performance benchmarking
+- [ ] Phase 9: Interactive dashboard
+- [ ] Phase 10: Testing and documentation
+
+## Project Status
+
+Currently under active development.
+
+AI evaluation capabilities and performance results
+will be added after implementation and testing.
+
+## License
+
+This project is licensed under the MIT License.

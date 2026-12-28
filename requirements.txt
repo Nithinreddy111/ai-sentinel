@@ -1,0 +1,14 @@
+# AI Sentinel - Project Dependencies
+
+torch
+transformers
+sentence-transformers
+datasets
+sentencepiece
+pandas
+numpy
+scikit-learn
+matplotlib
+plotly
+streamlit
+pytest
