@@ -100,7 +100,7 @@ python main.py
 ## Development Roadmap
 
 - [x] Phase 1: Project initialization
-- [ ] Phase 2: Evaluation dataset preparation
+- [x] Phase 2: Evaluation dataset preparation
 - [ ] Phase 3: AI model integration
 - [ ] Phase 4: Failure detection
 - [ ] Phase 5: Failure classification
@@ -120,3 +120,44 @@ will be added after implementation and testing.
 ## License
 
 This project is licensed under the MIT License.
+
+
+## Evaluation Dataset Pipeline
+
+AI Sentinel includes a reproducible dataset preparation
+pipeline using TruthfulQA, SQuAD and controlled custom
+evaluation examples.
+
+### Dataset Targets
+
+| Source | Records |
+|---|---:|
+| TruthfulQA | 300 |
+| SQuAD | 200 |
+| Custom | 20 |
+| Total | 520 |
+
+### Dataset Quality Assurance
+
+- Standardized evaluation schema
+- Balanced correctness labels
+- Reproducible question-level dataset splits
+- Duplicate ID detection
+- Label consistency validation
+- Direct question-level leakage detection
+- Automated unit tests
+
+### Run Dataset Preparation
+
+```bash
+python main.py prepare
+python main.py validate
+python -m unittest discover -s tests -v
+```
+
+See [Dataset Documentation](docs/dataset_documentation.md)
+for methodology, attribution and limitations.
+
+Dataset preparation does not yet measure AI model
+performance. Synthetic negatives are identified separately
+from dataset-provided answers.

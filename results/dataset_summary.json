@@ -1,0 +1,32 @@
+{
+    "total_records": 520,
+    "unique_questions": 260,
+    "correct_answers": 260,
+    "incorrect_answers": 260,
+    "source_distribution": {
+        "truthfulqa": 300,
+        "squad": 200,
+        "custom": 20
+    },
+    "failure_distribution": {
+        "none": 260,
+        "incorrect_unspecified": 150,
+        "synthetic_negative": 100,
+        "incomplete_answer": 3,
+        "irrelevant_answer": 2,
+        "factual_error": 3,
+        "unsupported_claim": 2
+    },
+    "split_distribution": {
+        "train": 364,
+        "test": 72,
+        "validation": 84
+    },
+    "answer_origin_distribution": {
+        "research_dataset": 400,
+        "synthetic": 100,
+        "manual_test_case": 20
+    },
+    "records_with_evidence": 220,
+    "random_seed": 42
+}

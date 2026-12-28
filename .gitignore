@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# AI Sentinel - Downloaded and generated datasets
+data/raw/
+data/processed/
+
+# AI model files and caches
+.cache/
+models/
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+
+# Environment variables
+.env
+.env.*
