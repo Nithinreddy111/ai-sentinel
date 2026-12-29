@@ -236,3 +236,6 @@ checkpoints/
 # Environment variables
 .env
 .env.*
+# Phase 3 - Local AI-generated responses
+results/model_responses.csv
+phase3_results.zip
