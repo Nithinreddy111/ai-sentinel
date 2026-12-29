@@ -8,7 +8,7 @@ from pathlib import Path
 
 
 PROJECT_NAME = "AI Sentinel"
-VERSION = "0.2.0"
+VERSION = "0.3.0"
 
 ROOT = Path(__file__).resolve().parent
 
@@ -61,7 +61,19 @@ def show_status():
     print("\nDevelopment Progress:")
     print("Phase 1: Project initialization")
     print("Phase 2: Dataset preparation")
-    print("Next: Phase 3 - AI model integration")
+    model_path = ROOT / "results" / "model_run_summary.json"
+
+    if model_path.exists():
+        with model_path.open(encoding="utf-8") as file:
+            model_summary = json.load(file)
+
+        print("\nModel Experiment Status:")
+        print(f"Questions: {model_summary['questions']}")
+        print(f"Response attempts: {model_summary['total_attempts']}")
+        print(f"Successful responses: {model_summary['total_successful']}")
+
+    print("Phase 3: AI model integration")
+    print("Next: Phase 4 - Failure detection")
 
     print("=" * 60)
 

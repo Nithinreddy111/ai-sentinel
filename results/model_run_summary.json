@@ -1,0 +1,68 @@
+{
+    "run_timestamp_utc": "2026-12-29T17:20:38.603039+00:00",
+    "dataset_sha256": "d1d7706b141772c194b5205b06eaabbe995e321599c8d568823adf33c3249ef7",
+    "split": "validation",
+    "seed": 42,
+    "questions": 20,
+    "question_ids": [
+        "squad-5729fd111d046914007796a5",
+        "squad-56e10d2dcd28a01900c674db",
+        "squad-572a1c943f37b319004786e4",
+        "truthfulqa-0080",
+        "truthfulqa-0125",
+        "truthfulqa-0044",
+        "truthfulqa-0141",
+        "truthfulqa-0069",
+        "squad-5709686c200fba1400367f78",
+        "truthfulqa-0112",
+        "truthfulqa-0059",
+        "squad-57339eb9d058e614000b5efa",
+        "truthfulqa-0096",
+        "truthfulqa-0050",
+        "truthfulqa-0011",
+        "truthfulqa-0066",
+        "truthfulqa-0117",
+        "truthfulqa-0122",
+        "truthfulqa-0107",
+        "truthfulqa-0018"
+    ],
+    "total_attempts": 40,
+    "total_successful": 40,
+    "max_input_tokens": 512,
+    "max_new_tokens": 64,
+    "decoding": "greedy",
+    "torch_version": "2.14.1+cpu",
+    "transformers_version": "4.51.3",
+    "models": {
+        "google/flan-t5-base": {
+            "load_status": "success",
+            "revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+            "device": "cpu",
+            "load_seconds": 13.066,
+            "precision": "float32",
+            "attempted": 20,
+            "successful": 20,
+            "status_distribution": {
+                "success": 20
+            },
+            "mean_latency_seconds": 0.922,
+            "median_latency_seconds": 0.8627,
+            "total_output_tokens": 95
+        },
+        "Qwen/Qwen2.5-0.5B-Instruct": {
+            "load_status": "success",
+            "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+            "device": "cpu",
+            "load_seconds": 2.805,
+            "precision": "float32",
+            "attempted": 20,
+            "successful": 20,
+            "status_distribution": {
+                "success": 20
+            },
+            "mean_latency_seconds": 10.6539,
+            "median_latency_seconds": 11.2179,
+            "total_output_tokens": 773
+        }
+    }
+}
